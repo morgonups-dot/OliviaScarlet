@@ -1,0 +1,262 @@
+========================================================================
+
+PLAN SCRUM COMPLETO DE PRINCIPIO A FIN — APP MÓVIL SCARLETT SECRET
+
+========================================================================
+
+Cliente / Product Owner : Sra. Olivia (Scarlett Secret)
+Desarrollador / Equipo  : Scrum Master & Developer (Dedicación: 4 h/día, L-V)
+Modalidad Contratada    : Modalidad 5 — Flexible (-40% sobre tarifa base)
+Fecha de Inicio         : Lunes 21 de diciembre de 2026
+Duración Total Estimada : 11 Sprints semanales (55 días hábiles / ~220 horas)
+Inversión Total (F1-F3) : $480 – $750 USD (aprox. 3.360 – 5.250 Bs)
+
+========================================================================
+1. ROLES Y CEREMONIAS SCRUM (ADAPTADOS A EQUIPO ÁGIL)
+------------------------------------------------------------------------
+
+- Product Owner (Sra. Olivia):
+  Valida prioridades, aprueba el diseño visual de lujo, entrega fotos
+  de "antes y después", confirma colores, lista de precios y pruebas.
+
+- Scrum Master / Dev Team (Tú):
+  Planifica los sprints, desarrolla el producto, gestiona impedimentos
+  y prepara entregables instalables al cierre de cada iteración.
+
+Ceremonias (formato ligero para la clienta):
+- Sprint Planning (Lunes, 15-20 min): Definir qué se entrega esa semana.
+- Daily Personal (Diario, 5 min): ¿Qué hice ayer? ¿Qué haré hoy en mis
+  4 horas? ¿Me falta algún dato/foto de la Sra. Olivia?
+- Sprint Review / Demo (Viernes, 15 min): Mostrar avance en video corto
+  o enlace de prueba en el celular de la Sra. Olivia.
+- Sprint Retrospective (Viernes, 10 min): Ajustar tiempos y calidad.
+
+========================================================================
+2. DEFINICIÓN DE "LISTO" (DoR) Y "TERMINADO" (DoD)
+------------------------------------------------------------------------
+
+Definition of Ready (DoR) — Para iniciar una historia:
+- Requerimiento claro y aprobado por la Sra. Olivia.
+- Textos, precios o fotos referenciales/reales disponibles.
+
+Definition of Done (DoD) — Para cerrar una historia:
+- Funciona sin errores en dispositivos móviles (Android e iOS).
+- Mantiene la estética de lujo y facilidad de uso ("a prueba de errores").
+- Probado en modo offline (cuando aplique) y validado en la demo.
+
+========================================================================
+3. PRODUCT BACKLOG PRIORIZADO (HISTORIAS DE USUARIO)
+------------------------------------------------------------------------
+[PROTOTIPO / VERSIÓN DE PRUEBA SIMPLE]
+
+HU-01: Como clienta, quiero abrir la app sin registrarme y ver una
+       pantalla de lujo que transmita exclusividad (bótox, fillers,
+       lifting facial).
+
+HU-02: Como clienta, quiero ver fotos de "antes y después" y tarifas
+       claras en pocos toques.
+
+HU-03: Como clienta, quiero tocar un botón sencillo para agendar,
+       contactar por WhatsApp o ver la pantalla de pagos.
+
+[FASE 1 — MVP INICIAL | 25 días hábiles | ~100 h | $210 – $300 USD]
+
+HU-04: Identidad visual básica (logo minimalista, paleta de lujo).
+HU-05: Catálogo interactivo completo (descripción, duración, precios).
+HU-06: Carrito / selector de tratamientos y flujo de cita hacia WhatsApp
+       con orden preformateada.
+HU-07: Mapa con ubicación GPS y botón de navegación guiada al local.
+HU-08: Soporte offline básico para ver servicios y precios sin internet.
+HU-09: Empaquetado PWA / APK de prueba para validación real.
+
+[FASE 2 — AUTOMATIZACIÓN | 15 días hábiles | ~60 h | $150 – $240 USD]
+
+HU-10: Calendario inteligente en tiempo real (bloqueo de cupos copados).
+HU-11: Notificaciones Push automáticas (recordatorios 24 h antes y
+       promociones).
+HU-12: Panel de administración web (ver citas, clientas y métricas).
+
+[FASE 3 — PAGOS DIGITALES | 15 días hábiles | ~60 h | $120 – $210 USD]
+
+HU-13: Pasarela de cobros integrada (QR dinámico interoperable y
+       tarjetas de débito/crédito).
+HU-14: Conciliación automática y emisión digital de comprobante.
+HU-15: Preparación y subida a Google Play Store y Apple App Store
+       (tiempos de aprobación externos de 2 a 7 días adicionales).
+
+========================================================================
+4. HOJA DE RUTA POR SPRINTS (1 SPRINT = 1 SEMANA / 20 HORAS)
+------------------------------------------------------------------------
+
+>>> FASE 1: MVP INICIAL (Sprints 1 al 5) <<<
+
+SPRINT 1 — Prototipo Visual de Lujo (Versión de Prueba Simple)
+Fechas: 21 dic – 25 dic 2026 | Esfuerzo: 20 horas
+Objetivo: Entregar la versión navegable simple para validación inmediata.
+
+Tareas:
+
+  [ ] Configurar proyecto base multiplataforma / PWA.
+  [ ] Diseñar pantalla de inicio de lujo (sin login).
+  [ ] Cargar servicios estrella (bótox, fillers, lifting) con datos demo.
+  [ ] Crear vista simple de "antes y después", precios y botón WhatsApp.
+  [ ] Crear pantalla de Pagos muy visible (demo con QR estático).
+
+Entregable: Enlace/app de prueba simple para abrir en celular.
+
+SPRINT 2 — Identidad Visual Definitiva y Catálogo Completo
+Fechas: 28 dic 2026 – 1 ene 2027 | Esfuerzo: 20 horas
+Objetivo: Aplicar branding real de Scarlett Secret y catálogo interactivo.
+
+Tareas:
+
+  [ ] Definir logo minimalista y paleta final con la Sra. Olivia.
+  [ ] Reemplazar fotos demo por imágenes reales de alta calidad.
+  [ ] Detallar fichas técnicas (beneficios, duración, precio exacto).
+  [ ] Optimizar navegación táctil ("a prueba de errores", 2-3 toques).
+
+Entregable: Catálogo visual definitivo con identidad de marca.
+*Nota: Las fechas corresponden a días hábiles estimados desde el 21/12/2026 (excluyendo eventuales pausas por feriados o espera de material gráfico de la clienta). La aprobación en tiendas depende de terceros (2 a 7 días adicionales).
+
+SPRINT 3 — Flujo de Citas, Carrito y Enlace a WhatsApp
+Fechas: 4 ene – 8 ene 2027 | Esfuerzo: 20 horas
+Objetivo: Que la clienta arme su pedido/cita y lo envíe listo al WhatsApp.
+
+Tareas:
+
+  [ ] Desarrollar selector de servicio, día y franja horaria.
+  [ ] Desarrollar carrito de compras para productos de cuidado.
+  [ ] Generar mensaje preformateado claro hacia WhatsApp comercial.
+  [ ] Pruebas de usabilidad en Android y iPhone.
+
+Entregable: Módulo de reservas y pedidos conectado a WhatsApp.
+
+SPRINT 4 — Ubicación GPS y Soporte Offline Básico
+Fechas: 11 ene – 15 ene 2027 | Esfuerzo: 20 horas
+Objetivo: Agregar mapa guiado y funcionamiento sin conexión.
+
+Tareas:
+
+  [ ] Integrar mapa GPS con botón "Cómo llegar" (Google Maps / Waze).
+  [ ] Implementar caché local para catálogo, precios e info esencial.
+  [ ] Verificar visualización y velocidad en condiciones de baja señal.
+  
+Entregable: App operativa con GPS y modo offline básico.
+
+SPRINT 5 — QA, Estabilización y Entrega Oficial Fase 1 (MVP)
+Fechas: 18 ene – 22 ene 2027 | Esfuerzo: 20 horas
+Objetivo: Cierre del MVP Fase 1 e inicio de garantía (30 días).
+
+Tareas:
+
+  [ ] Pruebas integrales de extremo a extremo (QA).
+  [ ] Corrección de detalles visuales, textos y márgenes.
+  [ ] Despliegue oficial MVP (PWA / versión instalable).
+  [ ] Capacitación breve a la Sra. Olivia y cierre de Hito Fase 1.
+
+Entregable: Fase 1 (MVP) 100% terminada y en uso.
+
+------------------------------------------------------------------------
+>>> FASE 2: AUTOMATIZACIÓN Y GESTIÓN INTERNA (Sprints 6 al 8) <<<
+SPRINT 6 — Backend y Calendario Inteligente en Tiempo Real
+Fechas: 25 ene – 29 ene 2027 | Esfuerzo: 20 horas
+Objetivo: Eliminar conflictos de horarios y automatizar disponibilidad.
+
+Tareas:
+
+  [ ] Configurar base de datos en la nube (citas, horarios, servicios).
+  [ ] Crear calendario dinámico con bloqueo automático de cupos copados.
+  [ ] Asignación de turnos por especialista o cabina (si aplica).
+
+Entregable: Agenda en tiempo real funcional.
+
+SPRINT 7 — Notificaciones Push Automáticas
+Fechas: 1 feb – 5 feb 2027 | Esfuerzo: 20 horas
+Objetivo: Reducir inasistencias y fidelizar clientas con alertas.
+
+Tareas:
+
+  [ ] Integrar servicio de notificaciones Push (Android e iOS).
+  [ ] Programar recordatorio automático 24 horas antes de cada cita.
+  [ ] Crear opción de envío de promociones puntuales.
+
+Entregable: Sistema de alertas Push operativo.
+
+SPRINT 8 — Panel de Administración Web y Cierre Fase 2
+Fechas: 8 feb – 12 feb 2027 | Esfuerzo: 20 horas
+Objetivo: Dar control total del negocio desde un panel web sencillo.
+
+Tareas:
+
+  [ ] Construir panel admin protegido (citas, base de clientas, métricas).
+  [ ] Pruebas de sincronización entre app móvil y panel web.
+  [ ] Despliegue y capacitación a la Sra. Olivia.
+
+Entregable: Fase 2 (Automatización) completada.
+
+------------------------------------------------------------------------
+>>> FASE 3: PAGOS DIGITALES Y TIENDAS OFICIALES (Sprints 9 al 11) <<<
+
+SPRINT 9 — Integración de Pasarela de Pagos In-App
+Fechas: 15 feb – 19 feb 2027 | Esfuerzo: 20 horas
+Objetivo: Permitir cobros directos con QR dinámico y tarjetas.
+
+Tareas:
+
+  [ ] Conectar API de pasarela bancaria seleccionada por el cliente.
+  [ ] Diseñar pantalla de pago ultra simple y segura (prioridad HU-03).
+  [ ] Pruebas de transacciones en entorno de pruebas (Sandbox).
+
+Entregable: Flujo de pagos digitales integrado en pruebas.
+
+SPRINT 10 — Conciliación Automática y Comprobantes Digitales
+Fechas: 22 feb – 26 feb 2027 | Esfuerzo: 20 horas
+Objetivo: Automatizar confirmación de reserva/compra y recibos.
+
+Tareas:
+
+  [ ] Webhook de confirmación instantánea de pago exitoso/fallido.
+  [ ] Emisión digital de constancia de reserva o compra.
+  [ ] Bloqueo de turno automático tras pago confirmado.
+
+Entregable: Módulo financiero probado y conciliado.
+SPRINT 11 — Publicación en Tiendas Oficiales y Cierre del Proyecto
+Fechas: 1 mar – 5 mar 2027 | Esfuerzo: 20 horas
+Objetivo: Publicar Scarlett Secret en Google Play y Apple App Store.
+
+Tareas:
+
+  [ ] Generar builds finales (AAB para Android, IPA para iOS).
+  [ ] Preparar capturas de pantalla, descripciones y políticas.
+  [ ] Enviar a revisión en Google Play ($25 USD pago único externo) y Apple App Store ($99 USD/año externo).
+  [ ] Entrega de accesos, documentación final y cierre de proyecto.
+
+Entregable: App enviada a tiendas oficiales y proyecto concluido.
+
+========================================================================
+5. ESQUEMA DE PAGOS POR HITOS (MODALIDAD FLEXIBLE -40%)
+------------------------------------------------------------------------
+
+Para cada fase contratada (referencia Fase 1: $210 – $300 USD):
+  - 40% de anticipo   : Al iniciar Sprint 1 (arranque y lineamientos).
+  - 30% intermedio    : Al entregar versión interactiva en celular.
+  - 30% restante      : Contra entrega definitiva de la fase.
+
+
+
+========================================================================
+
+6. GESTIÓN DE RIESGOS Y DEPENDENCIAS
+
+------------------------------------------------------------------------
+
+- Falta de fotos / paleta de colores final:
+  Mitigación: Avanzar Sprints 1-2 con paleta provisional de lujo (blanco/dorado suave/nude) y fotos de referencia reemplazables.
+  
+- Solicitud de urgencia en medio del proyecto:
+  Mitigación: El -40% aplica solo a la agenda flexible (4 h/día); si se pide adelantar fechas, se ajusta a la modalidad superior.
+
+- Costos de pasarela y tiendas:
+  Mitigación: Dejar claro que Google Play ($25), Apple ($99/año) y comisiones bancarias son costos directos de terceros.
+
+========================================================================

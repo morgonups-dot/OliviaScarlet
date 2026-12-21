@@ -1,0 +1,69 @@
+========================================================================
+CUESTIONARIO DE DISEÑO Y PLANIFICACIÓN — SU NUEVA APLICACIÓN MÓVIL
+========================================================================
+Fecha y hora de respuesta: 14/12/2026 - 13:41:11
+
+1. ¿Cuál es su nombre completo y cómo prefiere que me dirija a usted?
+   R: Olivia
+
+2. ¿Cómo se llama su negocio, proyecto o marca?
+   R: Scarlett secret
+
+3. Si tuviera que explicar en pocas palabras para qué sirve su aplicación, ¿cómo la describiría?
+   R: Te hago treatments estéticos en la piel para very mas joven y mas bella
+
+4. ¿Quiénes serán las personas que utilizarán principalmente la aplicación?
+   R:
+   - Mis clientes actuales y futuros (para comprar, pedir o reservar)
+   - Público en general (cualquier persona que descargue la app)
+   - Mi equipo de trabajo o empleados (para uso interno del negocio)
+   - Familiares o un grupo cerrado de personas
+
+5. ¿Cómo le gustaría que entren las personas al abrir la aplicación?
+   R: Entrada libre y directa (abren la app y ya ven todo, sin registrarse)
+
+6. Por favor, cuénteme paso a paso qué le gustaría que haga una persona apenas abre la app:
+   R:
+   - Experiencia visual de lujo: Que lo primero que vean las clientas o pacientes transmita exclusividad, lujo y un acabado visual de primer nivel.
+   - Catálogo y resultados: Que luego vean los servicios que ofrece (como bótox, fillers, lifting facial, entre otros) junto con fotografías de "antes y después".
+   - Precios claros: Que puedan consultar fácilmente las tarifas de cada tratamiento.
+   - Contacto y citas: Que vean de forma directa cómo contactarse y dónde agendar sus citas.
+   - Pagos (prioridad principal): Que tengan un acceso muy visible para realizar sus pagos sin complicaciones.
+   - Facilidad de uso extrema: Todo el recorrido debe ser muy intuitivo, simple y rápido ("a prueba de errores"), en pocos toques y sin menús complicados[cite: 2].
+
+7. ¿Qué herramientas necesita que tenga su aplicación? (Marque todas las que le sirvan)
+   R:
+   - Catálogo con fotos, descripciones y precios de productos o servicios
+   - Carrito de compras para armar pedidos
+   - Calendario para reservar citas, turnos o mesas
+   - Pagos dentro de la app (por código QR, tarjeta o transferencia)
+   - Notificaciones (mensajes que aparecen en la pantalla del celular del cliente con ofertas o recordatorios)
+   - Mapa / Ubicación GPS (para saber dónde entregar un pedido o mostrar cómo llegar a su local)
+   - Botón directo para escribirle a su WhatsApp
+   - Que funcione aunque el teléfono no tenga internet en ese momento
+
+8. Cuando cambien sus precios, productos u horarios, ¿cómo prefiere actualizarlos?
+   R: Prefiero enviarle los cambios a usted para que se encargue de actualizarlos
+
+9. ¿Ya cuenta con un logotipo o colores definidos para su negocio?
+   R: No tengo logo todavía, pero sí tengo idea de qué colores me gustan
+
+10. ¿Qué estilo visual le gustaría que transmita su aplicación?
+    R:
+    - Elegante y minimalista (fondos limpios, colores suaves, estilo fino)
+    - Alegre, cálida y cercana (colores vivos, acogedora)
+    - Moderna y llamativa
+    - Seria y profesional
+
+11. Mencione 2 o 3 aplicaciones que use en su celular y le gusten mucho:
+    R: WhatsApp
+
+12. ¿Cómo le gustaría que sus clientes instalen la aplicación en sus celulares?
+    R: Quiero que esté en las tiendas oficiales (Google Play para Android y App Store para iPhone)
+
+13. ¿Tiene alguna fecha ideal para estrenar la aplicación?
+    R: No tengo apuro
+
+14. ¿Desea agregar algún comentario, duda o detalle especial?
+    R: No
+========================================================================

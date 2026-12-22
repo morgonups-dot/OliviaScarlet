@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="manifest" href="Source/manifest.json">
+    <title>Scarlett Secret | Estética de Lujo</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+    <div class="menu-btn" onclick="toggleLang()">&#127760;</div>
+    <div class="lang-switcher" id="langSwitcher">
+        <span class="lang-option" onclick="setLang('es')">ES (BO)</span>
+        <span class="lang-option" onclick="setLang('en')">EN (UK)</span>
+    </div>
+    <!-- SPLASH -->
+    <div id="splash-screen">
+        <div class="splash-bg"></div>
+        <div class="splash-content">
+            <svg class="logo-mono" width="72" height="72" viewBox="0 0 64 64" aria-label="Scarlett Secret monogram">
+                <circle cx="32" cy="32" r="30" fill="none" stroke="#d4af37" stroke-width="1.5"/>
+                <text x="32" y="41" text-anchor="middle" font-family="Playfair Display, serif" font-size="26" fill="#d4af37" letter-spacing="1">SS</text>
+            </svg>
+            <h1 class="shimmer-title">Scarlett Secret</h1>
+            <p data-i18n="sub" class="splash-sub">HAUTE ESTHETIQUE</p>
+        </div>
+    </div>
+
+    <!-- MAIN APP -->
+    <div class="app-container">
+        <header class="hero-parallax-wrapper">
+            <div class="parallax-bg" id="heroParallax"></div>
+            <div class="hero-content">
+                <svg class="logo-mono" width="56" height="56" viewBox="0 0 64 64" aria-label="Scarlett Secret monogram">
+                    <circle cx="32" cy="32" r="30" fill="none" stroke="#d4af37" stroke-width="1.5"/>
+                    <text x="32" y="41" text-anchor="middle" font-family="Playfair Display, serif" font-size="26" fill="#d4af37" letter-spacing="1">SS</text>
+                </svg>
+                <span class="logo-tag" data-i18n="tag">Exclusividad & Estetica Avanzada</span>
+                <h1 data-i18n="title">Scarlett Secret</h1>
+                <p class="subtitle" data-i18n="desc">Tratamientos para verte mas joven y bella</p>
+            </div>
+        </header>
+
+        <!-- CATALOGO 6 SERVICIOS -->
+        <section id="servicios">
+            <h2 class="stagger-item" data-i18n="services">Tratamientos</h2>
+            <div class="services-grid">
+
+                <article class="service-card stagger-item" data-service="botox">
+                    <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=600&q=70" alt="Boxtox" loading="lazy" class="service-img">
+                    <div class="service-header">
+                        <span class="service-title" data-i18n="t1">Boxtox Facial</span>
+                        <span class="service-price" data-i18n="t1price">$150</span>
+                    </div>
+                    <p class="service-desc" data-i18n="t1d">Suaviza lineas de expresion y arrugas con acabado natural.</p>
+                    <button class="ficha-toggle" onclick="toggleFicha('botox')" data-i18n="seeMore">Ver ficha completa</button>
+                    <div class="ficha" id="ficha-botox" hidden>
+                        <p><strong data-i18n="durLabel">Duracion:</strong> <span data-i18n="t1dur">30 min</span></p>
+                        <p><strong data-i18n="benefitsLabel">Beneficios:</strong> <span data-i18n="t1b">Reduce arrugas de frente y contorno de ojos; efecto visible en 3-5 dias.</span></p>
+                        <p><strong data-i18n="aftercareLabel">Cuidados post:</strong> <span data-i18n="t1c">No tocar la zona 4 h; evitar ejercicio 24 h.</span></p>
+                    </div>
+                </article>
+
+                <article class="service-card stagger-item" data-service="fillers">
+                    <img src="https://ikigaimedicinaestetica.com/wp-content/uploads/2025/07/Relleno-facial-842x1024.png" alt="Fillers" loading="lazy" class="service-img">
+                    <div class="service-header">
+                        <span class="service-title" data-i18n="t2">Fillers (Acido Hialuronico)</span>
+                        <span class="service-price" data-i18n="t2price">$220</span>
+                    </div>
+                    <p class="service-desc" data-i18n="t2d">Relleno de labios y pomulos con armonia facial.</p>
+                    <button class="ficha-toggle" onclick="toggleFicha('fillers')" data-i18n="seeMore">Ver ficha completa</button>
+                    <div class="ficha" id="ficha-fillers" hidden>
+                        <p><strong data-i18n="durLabel">Duracion:</strong> <span data-i18n="t2dur">45 min</span></p>
+                        <p><strong data-i18n="benefitsLabel">Beneficios:</strong> <span data-i18n="t2b">Volumen inmediato e hidratacion profunda; dura 9-12 meses.</span></p>
+                        <p><strong data-i18n="aftercareLabel">Cuidados post:</strong> <span data-i18n="t2c">Aplicar hielo 24 h; evitar maquillaje 12 h.</span></p>
+                    </div>
+                </article>
+
+                <article class="service-card stagger-item" data-service="lifting">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDUk-oEQGgS8Lg6Nhno8RbuBPD4f6AQGkubVOak5IpfA&s=10" alt="Lifting" loading="lazy" class="service-img">
+                    <div class="service-header">
+                        <span class="service-title" data-i18n="t3">Lifting Facial Avanzado</span>
+                        <span class="service-price" data-i18n="t3price">$300</span>
+                    </div>
+                    <p class="service-desc" data-i18n="t3d">Tensado profundo sin cirugia para contorno definido.</p>
+                    <button class="ficha-toggle" onclick="toggleFicha('lifting')" data-i18n="seeMore">Ver ficha completa</button>
+                    <div class="ficha" id="ficha-lifting" hidden>
+                        <p><strong data-i18n="durLabel">Duracion:</strong> <span data-i18n="t3dur">60 min</span></p>
+                        <p><strong data-i18n="benefitsLabel">Beneficios:</strong> <span data-i18n="t3b">Efecto lifting inmediato y estimulacion de colageno a 3 meses.</span></p>
+                        <p><strong data-i18n="aftercareLabel">Cuidados post:</strong> <span data-i18n="t3c">Hidratacion intensiva 48 h; evitar sol directo 1 semana.</span></p>
+                    </div>
+                </article>
+
+                <article class="service-card stagger-item" data-service="limpieza">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStc_71Ez4szOVoT-D11N3Ez-2gTOI3VvHNYpIS0qAZRQ&s" alt="Limpieza" loading="lazy" class="service-img">
+                    <div class="service-header">
+                        <span class="service-title" data-i18n="t4">Limpieza Facial Profunda</span>
+                        <span class="service-price" data-i18n="t4price">$80</span>
+                    </div>
+                    <p class="service-desc" data-i18n="t4d">Higiene completa con extraccion y mascarilla nutritiva.</p>
+                    <button class="ficha-toggle" onclick="toggleFicha('limpieza')" data-i18n="seeMore">Ver ficha completa</button>
+                    <div class="ficha" id="ficha-limpieza" hidden>
+                        <p><strong data-i18n="durLabel">Duracion:</strong> <span data-i18n="t4dur">50 min</span></p>
+                        <p><strong data-i18n="benefitsLabel">Beneficios:</strong> <span data-i18n="t4b">Piel libre de impurezas, poros limpios y textura uniforme.</span></p>
+                        <p><strong data-i18n="aftercareLabel">Cuidados post:</strong> <span data-i18n="t4c">Usar protector solar; evitar exfoliantes 5 dias.</span></p>
+                    </div>
+                </article>
+
+                <article class="service-card stagger-item" data-service="peeling">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSaVodhaqaDybV42J65QfggL-sx851CZdcerPzF0cfnaQ&s=10" alt="Peeling" loading="lazy" class="service-img">
+                    <div class="service-header">
+                        <span class="service-title" data-i18n="t5">Peeling Quimico</span>
+                        <span class="service-price" data-i18n="t5price">$120</span>
+                    </div>
+                    <p class="service-desc" data-i18n="t5d">Renovacion celular para manchas y cicatrices leves.</p>
+                    <button class="ficha-toggle" onclick="toggleFicha('peeling')" data-i18n="seeMore">Ver ficha completa</button>
+                    <div class="ficha" id="ficha-peeling" hidden>
+                        <p><strong data-i18n="durLabel">Duracion:</strong> <span data-i18n="t5dur">40 min</span></p>
+                        <p><strong data-i18n="benefitsLabel">Beneficios:</strong> <span data-i18n="t5b">Ton uniforme, luminosidad y reduccion de manchas en 3 sesiones.</span></p>
+                        <p><strong data-i18n="aftercareLabel">Cuidados post:</strong> <span data-i18n="t5c">Protector solar obligatorio 2 semanas; no rascar la piel.</span></p>
+                    </div>
+                </article>
+
+                <article class="service-card stagger-item" data-service="mesoterapia">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQoilvhc4AZVfuaN3-zm9G4bE5ZaBNk7WR19aFjC_-QVw&s=10" alt="Mesoterapia" loading="lazy" class="service-img">
+                    <div class="service-header">
+                        <span class="service-title" data-i18n="t6">Mesoterapia Facial</span>
+                        <span class="service-price" data-i18n="t6price">$130</span>
+                    </div>
+                    <p class="service-desc" data-i18n="t6d">Microinyecciones de vitaminas para revitalizar la piel.</p>
+                    <button class="ficha-toggle" onclick="toggleFicha('mesoterapia')" data-i18n="seeMore">Ver ficha completa</button>
+                    <div class="ficha" id="ficha-mesoterapia" hidden>
+                        <p><strong data-i18n="durLabel">Duracion:</strong> <span data-i18n="t6dur">40 min</span></p>
+                        <p><strong data-i18n="benefitsLabel">Beneficios:</strong> <span data-i18n="t6b">Hidratacion intensiva, firmeza y brillo saludable inmediato.</span></p>
+                        <p><strong data-i18n="aftercareLabel">Cuidados post:</strong> <span data-i18n="t6c">No maquillarse 12 h; evitar saunas 48 h.</span></p>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- ANTES / DESPUES -->
+        <section id="resultados">
+            <h2 class="stagger-item" data-i18n="ba">Resultados Antes y Despues</h2>
+            <div class="ba-gallery">
+                <div class="ba-card stagger-item">
+                    <div class="ba-placeholder">FOTO ANTES / DESPUES (BOXTOX)</div>
+                    <div class="ba-title" data-i18n="ba1">Rejuvenecimiento Frontal</div>
+                </div>
+                <div class="ba-card stagger-item">
+                    <div class="ba-placeholder">FOTO ANTES / DESPUES (FILLERS)</div>
+                    <div class="ba-title" data-i18n="ba2">Armonizacion de Labios</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- AGENDA Y PAGOS -->
+        <section id="agenda" class="actions-section">
+            <h2 class="stagger-item" data-i18n="agenda">Agenda y Pagos</h2>
+            <div class="stagger-item">
+                <a href="https://wa.me/591XXXXXXXX?text=Hola%20Scarlett%20Secret,%20deseo%20agendar%20una%20cita" class="btn btn-whatsapp" target="_blank"><span data-i18n="wa">Escribir por WhatsApp</span></a>
+            </div>
+            <div class="qr-box stagger-item">
+                <p style="color: var(--gold); margin-bottom: 0.8rem; font-weight: 500;" data-i18n="qr">Escanea para Pago Rapido (QR Estatico)</p>
+                <div class="qr-placeholder">[ QR PAGO SEGURO ]</div>
+            </div>
+        </section>
+
+        <footer>
+            <p>&copy; 2026 Scarlett Secret. Todos los derechos reservados.</p>
+        </footer>
+    </div>
+
+    <!-- BOTTOM NAV (2-3 toques) -->
+    <nav class="bottom-nav">
+        <a href="#servicios" data-i18n="navCat">Catalogo</a>
+        <a href="#resultados" data-i18n="navBa">Antes/Despues</a>
+        <a href="#agenda" data-i18n="navAgenda">Agenda</a>
+    </nav>
+
+    
+
+    
+    <script src="Source/js/app.js"></script>
+</body>
+</html>

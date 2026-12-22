@@ -2,7 +2,7 @@
   "name": "Scarlett Secret",
   "short_name": "Scarlett",
   "description": "Tratamientos estéticos de lujo para verte más joven y bella",
-  "start_url": "catalog.html",
+  "start_url": "index.html",
   "display": "standalone",
   "background_color": "#0a0a0a",
   "theme_color": "#8b0000",

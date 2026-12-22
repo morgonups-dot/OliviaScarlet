@@ -109,9 +109,9 @@
         /* SERVICES */
         .services-grid { display: grid; gap: 1.2rem; }
         .service-card {
-            background: var(--dark-card);
-            border: 1px solid rgba(212,175,55,0.2);
-            padding: 1.2rem; border-radius: 4px; transition: all 0.3s ease;
+        background: var(--dark-card);
+        border: 1px solid rgba(212,175,55,0.2);
+        padding: 1.2rem; border-radius: 4px; transition: all 0.3s ease;
         }
         .service-card:hover { border-color: var(--gold); box-shadow: 0 4px 20px rgba(212,175,55,0.15); transform: translateY(-2px); }
         .service-img { width: 100%; height: 180px; object-fit: cover; border-radius: 4px; margin-bottom: 0.8rem; }
@@ -120,13 +120,21 @@
         .service-price { color: var(--gold); font-weight: 600; font-size: 1.15rem; }
         .service-desc { font-size: 0.85rem; color: var(--gray); margin-bottom: 0.8rem; }
         .ficha-toggle {
-            width: 100%; margin-top: 0.6rem; padding: 0.5rem; background: transparent;
-            border: 1px solid var(--gold); color: var(--gold); text-transform: uppercase;
-            letter-spacing: 2px; font-size: 0.75rem; cursor: pointer; border-radius: 4px;
-            font-family: 'Montserrat', sans-serif;
+        width: 100%; margin-top: 0.6rem; padding: 0.5rem; background: transparent;
+        border: 1px solid var(--gold); color: var(--gold); text-transform: uppercase;
+        letter-spacing: 2px; font-size: 0.75rem; cursor: pointer; border-radius: 4px;
+        font-family: 'Montserrat', sans-serif;
         }
         .ficha-toggle:hover { background: var(--gold); color: var(--dark); }
-        .ficha { margin-top: 0.8rem; padding: 0.8rem; border-top: 1px dashed rgba(212,175,55,0.4); font-size: 0.85rem; }
+        .ficha {
+        margin-top: 0.8rem; padding: 0.8rem; border-top: 1px dashed rgba(212,175,55,0.4); font-size: 0.85rem;
+        max-height: 0; overflow: hidden; opacity: 0;
+        transition: max-height 0.5s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.4s ease, padding 0.4s ease;
+        padding: 0 0.8rem;
+        }
+        .ficha.open {
+        max-height: 500px; opacity: 1; padding: 0.8rem;
+        }
         .ficha p { margin-bottom: 0.5rem; }
         .ficha strong { color: var(--gold); font-weight: 600; }
         /* BEFORE/AFTER */

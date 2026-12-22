@@ -28,7 +28,7 @@
 
         function toggleFicha(id) {
             const f = document.getElementById('ficha-' + id);
-            f.hidden = !f.hidden;
+            f.classList.toggle('open');
         }
     
 

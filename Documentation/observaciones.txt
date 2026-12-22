@@ -1,0 +1,11 @@
+========================================================================
+OBSERVACIONES Y NOTAS FINALES — APP MÓVIL SCARLETT SECRET
+========================================================================
+Este archivo recopila notas, ajustes pendientes, comentarios de la Sra. Olivia
+y observaciones generales para la entrega final del proyecto.
+
+[Espacio reservado para notas durante los siguientes Sprints]
+- Sprint 1 (Prototipo y Estética): Completado.
+- Sprint 2 (Catálogo e Identidad Visual): Completado (imágenes ajustadas manualmente por la cliente).
+- Sprint 3 en adelante: Pendiente.
+========================================================================

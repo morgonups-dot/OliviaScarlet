@@ -30,10 +30,10 @@
             const f = document.getElementById('ficha-' + id);
             f.classList.toggle('open');
 
-            // After opening, scroll the card into view so details are always visible
+            // After opening, scroll so the button remains visible at top of card
             if (f.classList.contains('open')) {
                 setTimeout(() => {
-                    f.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                    f.scrollIntoView({ behavior: 'smooth', block: 'start' });
                 }, 300);
             }
         }

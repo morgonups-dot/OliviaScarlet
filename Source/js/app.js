@@ -29,6 +29,13 @@
         function toggleFicha(id) {
             const f = document.getElementById('ficha-' + id);
             f.classList.toggle('open');
+
+            // After opening, scroll the card into view so details are always visible
+            if (f.classList.contains('open')) {
+                setTimeout(() => {
+                    f.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                }, 300);
+            }
         }
 
         // Smooth scroll for bottom nav links

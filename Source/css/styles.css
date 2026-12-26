@@ -1,4 +1,7 @@
 
+        html {
+            scroll-behavior: smooth;
+        }
         :root {
             --scarlett: #8b0000;
             --scarlett-light: #a83232;
@@ -135,16 +138,17 @@
 /* Flotante "Ver ficha completa" */
 .ficha-flotante {
     position: fixed;
-    top: -100px; /* Arriba del botón */
+    top: 50%;
     left: 50%;
-    transform: translateX(-50%);
+    transform: translate(-50%, -50%);
     background: var(--dark-card);
     border: 1px solid var(--gold);
     border-radius: 8px;
-    padding: 1.5rem 1.5rem 2rem;
+    padding: 1.5rem;
     z-index: 10000;
     box-shadow: 0 10px 30px rgba(0,0,0,0.5);
-    width: 300px;
+    width: min(300px, 85vw);
+    max-width: 300px;
     animation: fadeInDown 0.3s ease-out;
     pointer-events: auto;
 }

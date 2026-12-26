@@ -36,26 +36,14 @@
 
 function showFloatingFicha(id) {
     const existing = document.querySelector('.ficha-flotante');
-    if (existing) {
-        existing.remove();
-    }
+    if (existing) { existing.remove(); }
     const ficha = document.getElementById('ficha-' + id);
     if (!ficha || !ficha.classList.contains('open')) return;
     const tooltip = document.createElement('div');
     tooltip.className = 'ficha-flotante';
-    tooltip.innerHTML = \`
-        <div style="width: 30px; height: 12px; margin: 0 auto; border: 12px solid var(--dark-card); border-color: var(--dark-card) transparent transparent; position: absolute; bottom: -12px; left: 50%; margin-left: -6px;"></div>
-        <div style="text-align: center; color: var(--light); font-size: 0.9rem;">
-            <strong>Detalle</strong>
-            <button class="close-flotante" onclick="hideFloatingFicha()" style="cursor: pointer; margin-top: 0.5rem; font-size: 0.8rem;">Cerrar</button>
-        </div>
-    \`;
-    const ficha = document.getElementById('ficha-' + id);
-    if (ficha) {
-        ficha.parentNode.style.position = 'relative';
-        ficha.parentNode.style.zIndex = '1000';
-        ficha.parentNode.appendChild(tooltip);
-    }
+    tooltip.innerHTML = ficha.innerHTML +
+        '<button class="close-flotante" onclick="hideFloatingFicha()" style="cursor:pointer;margin-top:0.8rem;width:100%;padding:0.5rem;border:1px solid var(--gold);background:transparent;color:var(--gold);border-radius:4px;">Cerrar</button>';
+    document.body.appendChild(tooltip);
 }
 
 function hideFloatingFicha() {
@@ -71,16 +59,17 @@ document.addEventListener('click', (e) => {
     }
 });
 
-        // Smooth scroll for bottom nav links
-        document.querySelectorAll('.bottom-nav a').forEach(link => {
-            link.addEventListener('click', (e) => {
-                e.preventDefault();
+        // Smooth scroll for bottom nav links - delegado, sin preventDefault (nativo + CSS smooth)
+        document.addEventListener('click', (e) => {
+            const link = e.target.closest('.bottom-nav a');
+            if (link) {
                 const targetId = link.getAttribute('href');
                 const targetSection = document.querySelector(targetId);
                 if (targetSection) {
-                    targetSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                    const top = targetSection.getBoundingClientRect().top + window.pageYOffset;
+                    window.scrollTo({ top: top, behavior: 'smooth' });
                 }
-            });
+            }
         });
     
 

@@ -132,6 +132,65 @@
         transition: max-height 0.5s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.4s ease, padding 0.4s ease;
         padding: 0 0.8rem;
         }
+/* Flotante "Ver ficha completa" */
+.ficha-flotante {
+    position: fixed;
+    top: -100px; /* Arriba del botón */
+    left: 50%;
+    transform: translateX(-50%);
+    background: var(--dark-card);
+    border: 1px solid var(--gold);
+    border-radius: 8px;
+    padding: 1.5rem 1.5rem 2rem;
+    z-index: 10000;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+    width: 300px;
+    animation: fadeInDown 0.3s ease-out;
+    pointer-events: auto;
+}
+
+.ficha-flotante::after {
+    content: "";
+    position: absolute;
+    bottom: -12px;
+    left: 50%;
+    margin-left: -6px;
+    border: 12px solid;
+    border-color: var(--dark-card) transparent transparent;
+    display: block;
+    width: 0;
+    z-index: 1001;
+}
+
+@keyframes fadeInDown {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.service-card.flotante-active .ficha-detalle {
+    position: fixed;
+    top: 100px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 1000;
+    background: var(--dark-card);
+    border: 1px solid var(--gold);
+    border-radius: 8px;
+    padding: 1.5rem;
+    width: 300px;
+    animation: fadeIn 0.3s ease;
+}
+
+/* Ocultar la ficha acordeón cuando esté flotante */
+.service-card.flotante-active .ficha {
+    display: none;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
         .ficha.open {
         max-height: 500px; opacity: 1; padding: 0.8rem;
         }

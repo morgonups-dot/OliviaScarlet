@@ -27,16 +27,49 @@
         });
 
         function toggleFicha(id) {
-            const f = document.getElementById('ficha-' + id);
-            f.classList.toggle('open');
+    const f = document.getElementById('ficha-' + id);
+    if (f) {
+        f.classList.toggle('open');
+    }
+    showFloatingFicha(id);
+}
 
-            // After opening, scroll so the button remains visible at top of card
-            if (f.classList.contains('open')) {
-                setTimeout(() => {
-                    f.scrollIntoView({ behavior: 'smooth', block: 'start' });
-                }, 300);
-            }
-        }
+function showFloatingFicha(id) {
+    const existing = document.querySelector('.ficha-flotante');
+    if (existing) {
+        existing.remove();
+    }
+    const ficha = document.getElementById('ficha-' + id);
+    if (!ficha || !ficha.classList.contains('open')) return;
+    const tooltip = document.createElement('div');
+    tooltip.className = 'ficha-flotante';
+    tooltip.innerHTML = \`
+        <div style="width: 30px; height: 12px; margin: 0 auto; border: 12px solid var(--dark-card); border-color: var(--dark-card) transparent transparent; position: absolute; bottom: -12px; left: 50%; margin-left: -6px;"></div>
+        <div style="text-align: center; color: var(--light); font-size: 0.9rem;">
+            <strong>Detalle</strong>
+            <button class="close-flotante" onclick="hideFloatingFicha()" style="cursor: pointer; margin-top: 0.5rem; font-size: 0.8rem;">Cerrar</button>
+        </div>
+    \`;
+    const ficha = document.getElementById('ficha-' + id);
+    if (ficha) {
+        ficha.parentNode.style.position = 'relative';
+        ficha.parentNode.style.zIndex = '1000';
+        ficha.parentNode.appendChild(tooltip);
+    }
+}
+
+function hideFloatingFicha() {
+    const tooltip = document.querySelector('.ficha-flotante');
+    if (tooltip) {
+        tooltip.remove();
+    }
+}
+
+document.addEventListener('click', (e) => {
+    if (!e.target.closest('.ficha-flotante') && !e.target.closest('.service-card')) {
+        hideFloatingFicha();
+    }
+});
 
         // Smooth scroll for bottom nav links
         document.querySelectorAll('.bottom-nav a').forEach(link => {

@@ -51,6 +51,8 @@ function hideFloatingFicha() {
     if (tooltip) {
         tooltip.remove();
     }
+    // Cerrar tambien la ficha acordeon para que el proximo click la abra de nuevo
+    document.querySelectorAll('.ficha.open').forEach(f => f.classList.remove('open'));
 }
 
 document.addEventListener('click', (e) => {

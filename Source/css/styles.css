@@ -147,8 +147,8 @@
     padding: 1.5rem;
     z-index: 10000;
     box-shadow: 0 10px 30px rgba(0,0,0,0.5);
-    width: min(300px, 85vw);
-    max-width: 300px;
+    width: min(280px, 90vw);
+    max-width: 280px;
     animation: fadeInDown 0.3s ease-out;
     pointer-events: auto;
 }

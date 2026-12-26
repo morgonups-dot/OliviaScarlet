@@ -138,16 +138,27 @@
     top: 50%;
     left: 50%;
     transform: translate(-50%, -50%);
-    background: var(--dark-card);
+    background: linear-gradient(135deg, rgba(25, 25, 25, 0.98) 0%, rgba(10, 10, 10, 0.98) 100%);
     border: 1px solid var(--gold);
-    border-radius: 8px;
-    padding: 1.5rem;
+    border-radius: 10px;
+    padding: 1.8rem;
     z-index: 10000;
-    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
-    width: min(280px, 90vw);
-    max-width: 280px;
-    animation: fadeInDown 0.3s ease-out;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.8), 0 0 20px rgba(212,175,55,0.15);
+    width: min(320px, 90vw);
+    max-width: 320px;
+    animation: luxuryModalOpen 0.45s cubic-bezier(0.16, 1, 0.3, 1) forwards;
     pointer-events: auto;
+}
+
+@keyframes luxuryModalOpen {
+    0% {
+        opacity: 0;
+        transform: translate(-50%, -44%) scale(0.9);
+    }
+    100% {
+        opacity: 1;
+        transform: translate(-50%, -50%) scale(1);
+    }
 }
 
 .ficha-flotante::after {

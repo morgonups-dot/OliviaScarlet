@@ -10,7 +10,7 @@
                     splash.style.display = 'none';
                     triggerStaggeredFadeIn();
                 }, 800);
-            }, 1800);
+            }, 4000);
 
             function triggerStaggeredFadeIn() {
                 staggerElements.forEach((el, index) => {

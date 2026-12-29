@@ -61,18 +61,12 @@ document.addEventListener('click', (e) => {
     }
 });
 
-        // Smooth scroll for bottom nav links - delegado, sin preventDefault (nativo + CSS smooth)
-        document.addEventListener('click', (e) => {
-            const link = e.target.closest('.bottom-nav a');
-            if (link) {
-                const targetId = link.getAttribute('href');
-                const targetSection = document.querySelector(targetId);
-                if (targetSection) {
-                    const top = targetSection.getBoundingClientRect().top + window.pageYOffset;
-                    window.scrollTo({ top: top, behavior: 'smooth' });
-                }
-            }
-        });
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', () => {
+                navigator.serviceWorker.register('/sw.js').catch(console.error);
+            });
+        }
+
     
 
 
@@ -161,6 +155,9 @@ document.addEventListener('click', (e) => {
             }
         };
 
+        function initPushNotifications() {}
+        function schedule24hReminder() {}
+
         function toggleLang() { document.getElementById('langSwitcher').classList.toggle('active'); }
         function setLang(lang) {
             document.querySelectorAll('[data-i18n]').forEach(el => {
@@ -169,4 +166,74 @@ document.addEventListener('click', (e) => {
             });
             document.getElementById('langSwitcher').classList.remove('active');
         }
+
+        function toggleLang() { document.getElementById('langSwitcher').classList.toggle('active'); }
+        function setLang(lang) {
+            document.querySelectorAll('[data-i18n]').forEach(el => {
+                const key = el.getAttribute('data-i18n');
+                el.innerText = translations[lang][key];
+            });
+            document.getElementById('langSwitcher').classList.remove('active');
+        }
+
+        function handlePayment() {
+            alert('Simulando conexión a pasarela bancaria... Redirigiendo a entorno Sandbox.');
+            console.log('API de pago: Invocando entorno Sandbox');
+        }
+
     
+// ---- CACHÉ LOCAL (Sprint 4): catálogo, precios e info esencial ----
+var SERVICE_IDS = ["botox", "fillers", "lifting", "limpieza", "peeling", "mesoterapia"];
+var CACHE_KEY_PREFIX = "scarlett-cache:";
+
+function cacheServiceData() {
+    for (var i = 0; i < SERVICE_IDS.length; i++) {
+        var id = SERVICE_IDS[i];
+        var card = document.querySelector('.service-card[data-service="' + id + '"]');
+        if (!card) continue;
+        try {
+            var title = card.querySelector('.service-title');
+            var price = card.querySelector('.service-price');
+            var desc = card.querySelector('.service-desc');
+            localStorage.setItem(CACHE_KEY_PREFIX + id, JSON.stringify({
+                title: title ? title.innerText : "",
+                price: price ? price.innerText : "",
+                desc: desc ? desc.innerText : ""
+            }));
+        } catch (e) { /* almacenamiento no disponible */ }
+    }
+}
+
+function restoreFromCache() {
+    if (navigator.onLine) return;
+    for (var j = 0; j < SERVICE_IDS.length; j++) {
+        var raw = null;
+        try { raw = localStorage.getItem(CACHE_KEY_PREFIX + SERVICE_IDS[j]); } catch (e) {}
+        if (!raw) continue;
+        try {
+            var data = JSON.parse(raw);
+            var card = document.querySelector('.service-card[data-service="' + SERVICE_IDS[j] + '"]');
+            if (card && card.querySelector('.service-title')) {
+                var t = card.querySelector('.service-title');
+                if (data.title) t.innerText = data.title;
+                var pr = card.querySelector('.service-price');
+                if (data.price) pr.innerText = data.price;
+                var d = card.querySelector('.service-desc');
+                if (data.desc) d.innerText = data.desc;
+            }
+        } catch (e) {}
+    }
+}
+
+window.addEventListener('online', cacheServiceData);
+window.addEventListener('offline', restoreFromCache);
+
+document.addEventListener('DOMContentLoaded', function () {
+    cacheServiceData();
+    if (!navigator.onLine) restoreFromCache();
+});
+
+// Registro del Service Worker (modo offline)
+if ('serviceWorker' in navigator) {
+    navigator.serviceWorker.register('sw.js');
+}

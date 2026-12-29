@@ -173,6 +173,20 @@
             display: flex; align-items: center; justify-content: center;
             color: #000; font-weight: bold; font-size: 0.85rem; border-radius: 4px;
         }
+        /* BOOKING UI (Sprint 6) */
+        .booking-container { background: rgba(0,0,0,0.3); border: 1px solid var(--gold); border-radius: 8px; padding: 1.5rem; margin: 1rem 0; text-align: left; }
+        .booking-field { margin-bottom: 1rem; }
+        .booking-field label { display: block; color: var(--gold); font-size: 0.8rem; margin-bottom: 0.4rem; text-transform: uppercase; letter-spacing: 1px; }
+        .booking-input { width: 100%; background: transparent; border: 1px solid rgba(212,175,55,0.4); color: white; padding: 0.6rem; border-radius: 4px; font-family: inherit; }
+        .booking-input:focus { border-color: var(--gold); outline: none; }
+        .slots-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(80px, 1fr)); gap: 0.5rem; margin-top: 0.5rem; }
+        .slot-btn { background: transparent; border: 1px solid var(--gold); color: var(--gold); padding: 0.5rem; border-radius: 4px; cursor: pointer; font-size: 0.8rem; transition: 0.3s; }
+        .slot-btn:hover:not([disabled]) { background: var(--gold); color: black; }
+        .slot-btn.selected { background: var(--gold); color: black; }
+        .slot-btn[disabled] { border-color: #444; color: #444; cursor: not-allowed; opacity: 0.5; }
+        .booking-summary { margin-top: 1rem; padding: 1rem; background: rgba(212,175,55,0.1); border-radius: 4px; display: none; }
+        .booking-summary.active { display: block; }
+        .confirm-booking-btn { width: 100%; background: var(--gold); color: black; border: none; padding: 0.8rem; border-radius: 4px; font-weight: bold; margin-top: 1rem; cursor: pointer; text-transform: uppercase; }
         footer {
             text-align: center; padding: 1.5rem; font-size: 0.75rem;
             color: var(--gray); border-top: 1px solid rgba(255,255,255,0.05);
@@ -203,6 +217,7 @@
             font-size: 0.7rem; letter-spacing: 1px; text-decoration: none; text-transform: uppercase;
         }
     </style>
+    <script src="js/booking.js"></script>
 </head>
 <body>
     <div class="menu-btn" onclick="toggleLang()">&#127760;</div>
@@ -359,7 +374,19 @@
             </div>
             <div class="qr-box stagger-item">
                 <p style="color: var(--gold); margin-bottom: 0.8rem; font-weight: 500;" data-i18n="qr">Escanea para Pago Rapido (QR Estatico)</p>
-                <div class="qr-placeholder">[ QR PAGO SEGURO ]</div>
+                <div id="webhook-pago" class="qr-placeholder">[ QR PAGO SEGURO ]</div>
+                <p data-i18n="confirmacionReserva">Confirmacion de pago exitoso</p>
+                <p data-i18n="bloqueoTurno">Turno bloqueado automaticamente</p>
+            </div>
+        </section>
+
+        <!-- UBICACION -->
+        <section id="ubicacion">
+            <h2 class="stagger-item" data-i18n="location">Ubicación</h2>
+            <div class="stagger-item" style="text-align: center;">
+                <a href="https://www.google.com/maps" target="_blank" class="btn" style="background: var(--gold); color: var(--dark);">Google Maps</a>
+                <a href="https://waze.com" target="_blank" class="btn" style="background: #007aff; color: #fff;">Waze</a>
+                <button class="btn" style="background: var(--scarlett-light); color: #fff; margin-top: 0.5rem;" onclick="comoLlegar()">Cómo llegar</button>
             </div>
         </section>
 
@@ -450,7 +477,10 @@
                 agenda: "Agenda y Pagos",
                 wa: "Escribir por WhatsApp",
                 qr: "Escanea para Pago Rapido (QR Estatico)",
-                navCat: "Catalogo", navBa: "Antes/Despues", navAgenda: "Agenda"
+                confirmacionReserva: "Confirmacion de pago exitoso",
+                bloqueoTurno: "Turno bloqueado automaticamente",
+                navCat: "Catalogo", navBa: "Antes/Despues", navAgenda: "Agenda",
+                location: "Ubicación", comoLlegar: "Cómo llegar"
             },
             en: {
                 title: "Scarlett Secret",
@@ -491,7 +521,10 @@
                 agenda: "Schedule & Payments",
                 wa: "Write via WhatsApp",
                 qr: "Scan for Quick Payment (Static QR)",
-                navCat: "Catalogue", navBa: "Before/After", navAgenda: "Book"
+                confirmacionReserva: "Payment confirmed successfully",
+                bloqueoTurno: "Turn automatically blocked",
+                navCat: "Catalogue", navBa: "Before/After", navAgenda: "Book",
+                location: "Location", comoLlegar: "How to get there"
             }
         };
 
